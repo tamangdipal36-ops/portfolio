@@ -1,0 +1,21 @@
+nav{
+    color: turquoise;
+    background-color: deeppink;
+    padding: 10px;
+    display : flex;
+    justify-content: space-around;
+
+
+    
+
+}
+p{
+    background-color: lightblue;
+    font-family: fantasy;
+    font-style: italic;
+   
+}
+a{
+    text-decoration: none;
+    word-spacing: 20px;
+}
